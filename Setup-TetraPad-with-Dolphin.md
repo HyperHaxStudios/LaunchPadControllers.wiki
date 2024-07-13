@@ -7,5 +7,5 @@
 7. Open Dolphin and go to `Options -> Controllers -> Configure`
 8. Change the `A button` to `X`, `B button` to `Z`, `Plus button` to `P`, and `Minus button` to `Backspace`
 9. Check the box by `Sideways Wii Remote`
-10. Save the configuration and Load Tetris Party or Tetris Party Live.
+10. Save the configuration and Load Tetris Party or Tetris Party Deluxe.
 11. Enjoy
